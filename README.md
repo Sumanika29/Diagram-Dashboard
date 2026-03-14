@@ -94,19 +94,19 @@ http://localhost:3000
 ### Upload Diagram
 
 <p align="center">
-  <img src="screenshots/upload.png" width="700">
+  <img src="./src/screenshots/upload.png" width="700">
 </p>
 
 ### Zoom Feature
 
 <p align="center">
-  <img src="screenshots/zoom.png" width="700">
+  <img src="./src/screenshots/zoom.png" width="700">
 </p>
 
 ### Component Placement
 
 <p align="center">
-  <img src="screenshots/placement.png" width="700">
+  <img src="./src/screenshots/placement.png" width="700">
 </p>
 
 ---
